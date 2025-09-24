@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery of Sifa ✨</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      overflow-x: hidden;
+      background: #000;
+    }
+
+    /* Background Slideshow */
+    .background {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      background-size: cover;
+      background-position: center;
+      animation: changeBg 25s infinite;
+      filter: brightness(0.6) blur(3px);
+    }
+
+    @keyframes changeBg {
+      0%   { background-image: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80'); }
+      25%  { background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80'); }
+      50%  { background-image: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80'); }
+      75%  { background-image: url('https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1600&q=80'); }
+      100% { background-image: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80'); }
+    }
+
+    header {
+      padding: 2rem;
+      font-size: 2.5rem;
+      font-weight: bold;
+      color: #fff;
+      text-shadow: 0 0 15px #ff00ff, 0 0 30px #00ffff;
+      animation: fadeIn 2s ease-in-out;
+      text-align: center;
+    }
+
+    /* Gallery Container */
+    .gallery-container {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding: 20px;
+      overflow-x: auto;
+      scroll-behavior: smooth;
+    }
+
+    /* Two Rows of Photos */
+    .gallery-row {
+      display: flex;
+      gap: 20px;
+    }
+
+    .gallery-row img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 20px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      box-shadow: 0 0 15px rgba(255, 0, 255, 0.4);
+      border: 2px solid rgba(255,255,255,0.2);
+      backdrop-filter: blur(5px);
+    }
+
+    .gallery-row img:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 25px #00ffff, 0 0 50px #ff00ff;
+      border-color: #fff;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 15px;
+      font-size: 1rem;
+      color: #ffccff;
+      text-shadow: 0 0 10px #00ffff;
+      text-align: center;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <!-- Background slideshow -->
+  <div class="background"></div>
+
+  <header>🚀 Futuristic Gallery of Sifa 🌸</header>
+
+  <!-- Gallery -->
+  <div class="gallery-container">
+    <div class="gallery-row">
+      <img src="sifa 5.jpg" alt="Sifa 1">
+      <img src="sifa 3.jpg" alt="Sifa 2">
+      <img src="sifa 2.jpg" alt="Sifa 3">
+      <img src="sifa 4.jpg" alt="Sifa 4">
+    </div>
+    <div class="gallery-row">
+      <img src="sifa 1.jpg" alt="Sifa 5">
+      <img src="sifa 2.jpg" alt="Sifa 6">
+      <img src="sifa 3.jpg" alt="Sifa 7">
+      <img src="sifa 4.jpg" alt="Sifa 8">
+    </div>
+  </div>
+
+  <footer>
+    Made with 💜 Futuristic Love for Sifa
+  </footer>
+</body>
+</html>
